@@ -1,4 +1,4 @@
-knowledge_base.json
+#knowledge_base.json#
 {
   "general_info": {
     "app's purpose": "Our platform connects investors and borrowers for Islamic-compliant financing.",
@@ -56,7 +56,7 @@ knowledge_base.json
   }
 }
 
-code
+#code#
 from fastapi import FastAPI
 from pydantic import BaseModel
 from typing import Optional
@@ -128,7 +128,7 @@ async def chat_endpoint(chat_req:ChatRequest):
     return {"response": response}
 
 
-sample outputs:
+#sample outputs:#
 1){
 	message:"how the app works?"
 	session_id:"string" (takes as "default" if no id is given since its optional to give it)
@@ -142,7 +142,7 @@ response:
 2)
 {
 
-    which mobile devices does the app supports?
+    "message":"which mobile devices does the app supports?"
 }
 
 response:
@@ -152,7 +152,7 @@ response:
 
 3)
 {
-   how to contact us?
+   "message":how to contact us?
 }
 
 
